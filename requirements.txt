@@ -1,0 +1,5 @@
+
+flask
+hindsight-client
+python-dotenv
+groq
